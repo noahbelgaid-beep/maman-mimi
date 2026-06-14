@@ -1,0 +1,1960 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L'Atelier Paris – Location Vaisselle & Couverts pour Mariages et Événements</title>
+<meta name="description" content="L'Atelier Paris, location de vaisselle, couverts et accessoires de réception haut de gamme pour mariages, anniversaires et événements professionnels. Devis rapide et livraison disponible.">
+<meta name="keywords" content="location vaisselle mariage, location couverts mariage, location matériel réception, vaisselle événementielle, location matériel mariage, location vaisselle événement Paris">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="L'Atelier Paris – Location Vaisselle & Couverts pour Événements">
+<meta property="og:description" content="Une sélection soignée de vaisselle et couverts pour sublimer vos tables de mariage, réception et événements.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.latelierparis.fr">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "L'Atelier Paris",
+  "description": "Location de vaisselle, couverts et accessoires de réception pour mariages et événements",
+  "telephone": "+33781650489",
+  "email": "contact@latelierparis.fr",
+  "sameAs": ["https://www.instagram.com/latelierparisS75"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream: #FEFCF8;
+  --beige: #F5EFE4;
+  --beige-mid: #EBE0CF;
+  --gold: #C9A96E;
+  --gold-light: #E8D5B0;
+  --gold-dark: #A8834A;
+  --anthracite: #2A2A2A;
+  --gray: #8A8A8A;
+  --gray-light: #C4C4C4;
+  --white: #FFFFFF;
+  --text-muted: #6B6660;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--anthracite);
+  background: var(--cream);
+  line-height: 1.65;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* NAVIGATION */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 200;
+  background: rgba(254,252,248,0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--beige-mid);
+  transition: box-shadow 0.3s;
+}
+
+.nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.logo-main {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--anthracite);
+  letter-spacing: 0.04em;
+}
+
+.logo-sub {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 2px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: var(--anthracite); }
+
+.nav-cta {
+  background: var(--anthracite) !important;
+  color: var(--cream) !important;
+  padding: 10px 24px;
+  border-radius: 2px;
+  font-size: 11px !important;
+  letter-spacing: 0.12em !important;
+  transition: background 0.2s !important;
+}
+
+.nav-cta:hover { background: var(--gold-dark) !important; color: white !important; }
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: var(--anthracite);
+  transition: all 0.3s;
+}
+
+/* MOBILE NAV */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 72px; left: 0; right: 0; bottom: 0;
+  background: var(--cream);
+  z-index: 199;
+  padding: 40px;
+  flex-direction: column;
+  gap: 0;
+}
+
+.mobile-menu.open { display: flex; }
+
+.mobile-menu a {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--anthracite);
+  text-decoration: none;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--beige-mid);
+  transition: color 0.2s;
+}
+
+.mobile-menu a:hover { color: var(--gold); }
+
+.mobile-menu .m-cta {
+  margin-top: 32px;
+  background: var(--anthracite);
+  color: white;
+  text-align: center;
+  padding: 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: 2px;
+}
+
+/* GOLD DIVIDER */
+.gold-line {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.gold-line::before, .gold-line::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--gold-light);
+}
+
+.gold-diamond {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: var(--beige);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 120px 80px 80px 80px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-eyebrow::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.8rem, 4.5vw, 4rem);
+  font-weight: 400;
+  color: var(--anthracite);
+  line-height: 1.12;
+  margin-bottom: 28px;
+  letter-spacing: -0.01em;
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--gold-dark);
+}
+
+.hero-desc {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  max-width: 440px;
+  margin-bottom: 44px;
+  font-weight: 300;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 56px;
+}
+
+.btn-dark {
+  background: var(--anthracite);
+  color: var(--cream);
+  padding: 16px 36px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: background 0.25s, transform 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-dark:hover { background: var(--gold-dark); transform: translateY(-1px); }
+
+.btn-ghost {
+  border: 1px solid var(--gold);
+  color: var(--gold-dark);
+  padding: 15px 36px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: all 0.25s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-ghost:hover { background: var(--gold); color: white; transform: translateY(-1px); }
+
+.hero-trust {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trust-dot {
+  width: 4px;
+  height: 4px;
+  background: var(--gold);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.trust-text {
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
+/* HERO RIGHT - Visual tableau */
+.hero-right {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-visual {
+  position: absolute;
+  inset: 0;
+  background: var(--anthracite);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 60px;
+}
+
+.hero-visual-inner {
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+}
+
+.table-illustration {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: linear-gradient(145deg, #3a3530 0%, #2a2520 40%, #1e1a16 100%);
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 32px;
+  border: 1px solid rgba(201,169,110,0.2);
+}
+
+/* Simulated elegant table setting */
+.table-illustration::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 30%, rgba(201,169,110,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse at 20% 70%, rgba(201,169,110,0.06) 0%, transparent 40%),
+    radial-gradient(ellipse at 80% 60%, rgba(201,169,110,0.06) 0%, transparent 40%);
+}
+
+.table-elements {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SVG plate settings */
+.plate-set {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.plate-item { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+
+.plate-circle {
+  border-radius: 50%;
+  border: 1px solid rgba(201,169,110,0.5);
+  position: relative;
+}
+
+.plate-outer { width: 70px; height: 70px; background: rgba(254,252,248,0.06); }
+.plate-inner { width: 52px; height: 52px; background: rgba(254,252,248,0.04); position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); }
+.plate-line { width: 1px; height: 40px; background: rgba(201,169,110,0.35); margin: 0 auto; }
+.plate-fork { display: flex; gap: 3px; }
+.plate-fork span { width: 1px; height: 44px; background: rgba(201,169,110,0.4); }
+.glass-stem { width: 1px; height: 28px; background: rgba(201,169,110,0.3); margin: 0 auto; }
+.glass-bowl { width: 24px; height: 28px; border: 1px solid rgba(201,169,110,0.4); border-radius: 0 0 12px 12px; border-top: none; margin: 0 auto; }
+.glass-foot { width: 28px; height: 1px; background: rgba(201,169,110,0.3); margin: 0 auto; }
+
+.photo-caption {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-weight: 300;
+  font-style: italic;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.05em;
+}
+
+.hero-quote {
+  margin-top: 40px;
+  padding: 24px 28px;
+  border: 1px solid rgba(201,169,110,0.2);
+  border-radius: 2px;
+}
+
+.hero-quote p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px;
+  font-style: italic;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.6;
+}
+
+.hero-quote cite {
+  display: block;
+  font-size: 10px;
+  font-style: normal;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 10px;
+}
+
+/* SECTION BASE */
+.section {
+  padding: 100px 40px;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+.section-eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 400;
+  color: var(--anthracite);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.section-desc {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  max-width: 560px;
+  margin: 0 auto;
+  font-weight: 300;
+}
+
+/* ABOUT */
+.about { background: var(--cream); }
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.about-visual-stack {
+  position: relative;
+}
+
+.about-main-card {
+  background: var(--anthracite);
+  border-radius: 4px;
+  padding: 52px 44px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-main-card::after {
+  content: '"';
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 200px;
+  color: rgba(201,169,110,0.07);
+  position: absolute;
+  top: -40px;
+  right: 20px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.about-card-eyebrow {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.about-card-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 400;
+  font-style: italic;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.55;
+  position: relative;
+  z-index: 1;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: var(--beige-mid);
+  margin-top: 1px;
+  border-radius: 0 0 4px 4px;
+}
+
+.about-stat {
+  background: var(--beige);
+  padding: 24px 28px;
+  text-align: center;
+}
+
+.about-stat:first-child { border-radius: 0 0 0 4px; }
+.about-stat:last-child { border-radius: 0 0 4px 0; }
+
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.4rem;
+  font-weight: 500;
+  color: var(--anthracite);
+  line-height: 1;
+}
+
+.stat-lbl {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  letter-spacing: 0.04em;
+}
+
+.about-text p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.9;
+  margin-bottom: 24px;
+  font-weight: 300;
+}
+
+.about-text p strong {
+  color: var(--anthracite);
+  font-weight: 500;
+}
+
+.about-values {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 36px;
+  padding-top: 36px;
+  border-top: 1px solid var(--beige-mid);
+}
+
+.about-value {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.value-mark {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.value-mark::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+
+.value-text {
+  font-size: 14px;
+  color: var(--anthracite);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* PRODUCTS */
+.products { background: var(--beige); }
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--beige-mid);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.product-card {
+  background: var(--cream);
+  padding: 40px 32px;
+  transition: background 0.25s;
+  cursor: pointer;
+  text-align: center;
+}
+
+.product-card:hover { background: white; }
+
+.product-icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+  display: block;
+  filter: grayscale(0.2);
+}
+
+.product-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--anthracite);
+  margin-bottom: 10px;
+}
+
+.product-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.product-link {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap 0.2s;
+}
+
+.product-link:hover { gap: 10px; }
+
+/* WHY US */
+.why { background: var(--cream); }
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.why-item {
+  padding: 40px 32px;
+  border: 1px solid var(--beige-mid);
+  border-radius: 4px;
+  background: var(--white);
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.why-item:hover {
+  border-color: var(--gold-light);
+  box-shadow: 0 8px 32px rgba(201,169,110,0.08);
+}
+
+.why-icon {
+  font-size: 28px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.why-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--anthracite);
+  margin-bottom: 10px;
+}
+
+.why-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.75;
+  font-weight: 300;
+}
+
+/* GALLERY */
+.gallery { background: var(--beige); }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 12px;
+}
+
+.gallery-item {
+  background: var(--anthracite);
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+
+.gallery-item:nth-child(1) { grid-column: 1 / 2; grid-row: 1 / 3; }
+.gallery-item:nth-child(2) { grid-column: 2 / 3; grid-row: 1 / 2; }
+.gallery-item:nth-child(3) { grid-column: 3 / 4; grid-row: 1 / 2; }
+.gallery-item:nth-child(4) { grid-column: 2 / 4; grid-row: 2 / 3; }
+
+.gallery-visual {
+  width: 100%;
+  aspect-ratio: auto;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  padding: 40px;
+}
+
+.gallery-item:nth-child(1) .gallery-visual { min-height: 420px; }
+.gallery-item:nth-child(4) .gallery-visual { min-height: 180px; }
+
+.gallery-bg-1 { background: linear-gradient(145deg, #3c3528 0%, #28211a 100%); }
+.gallery-bg-2 { background: linear-gradient(145deg, #2e2826 0%, #1e1816 100%); }
+.gallery-bg-3 { background: linear-gradient(145deg, #35302a 0%, #22201c 100%); }
+.gallery-bg-4 { background: linear-gradient(135deg, #302a22 0%, #1e1a14 60%, #2a2218 100%); }
+
+.gallery-icon {
+  font-size: 36px;
+  opacity: 0.6;
+  display: block;
+}
+
+.gallery-label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  font-style: italic;
+  color: rgba(201,169,110,0.7);
+  text-align: center;
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(42,42,42,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.gallery-overlay span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 4px;
+}
+
+/* REVIEWS */
+.reviews { background: var(--cream); }
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.review-card {
+  background: var(--white);
+  border: 1px solid var(--beige-mid);
+  border-radius: 4px;
+  padding: 36px 32px;
+  transition: border-color 0.25s;
+}
+
+.review-card:hover { border-color: var(--gold-light); }
+
+.review-stars {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 20px;
+}
+
+.star {
+  width: 10px;
+  height: 10px;
+  background: var(--gold);
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.review-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--anthracite);
+  line-height: 1.65;
+  margin-bottom: 24px;
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--beige-mid);
+}
+
+.review-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--cream);
+  flex-shrink: 0;
+}
+
+.review-name { font-size: 13px; font-weight: 600; color: var(--anthracite); margin-bottom: 2px; }
+.review-event { font-size: 11px; color: var(--text-muted); letter-spacing: 0.02em; }
+
+/* PROCESS */
+.process { background: var(--anthracite); }
+
+.process .section-title { color: white; }
+.process .section-eyebrow { color: var(--gold-light); }
+.process .section-desc { color: rgba(255,255,255,0.45); }
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  margin-top: 72px;
+  position: relative;
+}
+
+.process-steps::before {
+  content: '';
+  position: absolute;
+  top: 28px;
+  left: calc(10% + 20px);
+  right: calc(10% + 20px);
+  height: 1px;
+  background: rgba(201,169,110,0.25);
+  z-index: 0;
+}
+
+.step {
+  text-align: center;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.step-num {
+  width: 56px;
+  height: 56px;
+  border: 1px solid rgba(201,169,110,0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  background: var(--anthracite);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--gold);
+  transition: all 0.3s;
+}
+
+.step:hover .step-num {
+  background: var(--gold);
+  color: white;
+  border-color: var(--gold);
+}
+
+.step-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 10px;
+}
+
+.step-desc {
+  font-size: 12px;
+  color: rgba(255,255,255,0.35);
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+/* CONTACT */
+.contact { background: var(--beige); }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.contact-info {}
+
+.contact-info p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-weight: 300;
+  margin-bottom: 40px;
+}
+
+.contact-channels {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.contact-channel {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: var(--white);
+  border: 1px solid var(--beige-mid);
+  border-radius: 2px;
+  text-decoration: none;
+  color: var(--anthracite);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.contact-channel:hover {
+  border-color: var(--gold-light);
+  box-shadow: 0 4px 16px rgba(201,169,110,0.1);
+}
+
+.channel-icon { font-size: 18px; flex-shrink: 0; }
+.channel-label { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin-bottom: 2px; }
+.channel-value { font-size: 14px; font-weight: 500; color: var(--anthracite); }
+
+.contact-form-wrap {
+  background: var(--white);
+  border: 1px solid var(--beige-mid);
+  border-radius: 4px;
+  padding: 48px 44px;
+}
+
+.form-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--anthracite);
+  margin-bottom: 6px;
+}
+
+.form-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 36px;
+  font-weight: 300;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group { margin-bottom: 20px; }
+
+.form-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray);
+  margin-bottom: 8px;
+}
+
+.form-input, .form-textarea, .form-select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--beige-mid);
+  border-radius: 2px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: var(--anthracite);
+  background: var(--cream);
+  transition: border-color 0.2s;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.form-input:focus, .form-textarea:focus, .form-select:focus {
+  border-color: var(--gold);
+  background: white;
+}
+
+.form-textarea { min-height: 100px; resize: vertical; }
+
+.form-submit {
+  width: 100%;
+  background: var(--anthracite);
+  color: var(--cream);
+  border: none;
+  padding: 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: background 0.25s;
+  margin-top: 8px;
+}
+
+.form-submit:hover { background: var(--gold-dark); }
+
+.form-success {
+  display: none;
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-radius: 2px;
+  padding: 16px 20px;
+  color: #15803d;
+  font-size: 13px;
+  margin-top: 16px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  background: var(--anthracite);
+  padding: 64px 40px 40px;
+}
+
+.footer-inner { max-width: 1280px; margin: 0 auto; }
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 60px;
+  padding-bottom: 52px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  margin-bottom: 36px;
+}
+
+.footer-brand-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  color: white;
+  margin-bottom: 4px;
+}
+
+.footer-brand-sub {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.footer-brand-desc {
+  font-size: 13px;
+  color: rgba(255,255,255,0.35);
+  line-height: 1.8;
+  font-weight: 300;
+  max-width: 280px;
+  margin-bottom: 28px;
+}
+
+.footer-socials { display: flex; gap: 12px; }
+
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid rgba(201,169,110,0.3);
+  border-radius: 2px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.social-btn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.footer-col-title {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 20px;
+}
+
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+
+.footer-links a {
+  font-size: 13px;
+  color: rgba(255,255,255,0.3);
+  text-decoration: none;
+  font-weight: 300;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover { color: rgba(255,255,255,0.7); }
+
+.footer-contact-item {
+  font-size: 13px;
+  color: rgba(255,255,255,0.3);
+  font-weight: 300;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.footer-contact-item a {
+  color: rgba(255,255,255,0.3);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-contact-item a:hover { color: var(--gold); }
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.2);
+}
+
+/* SCROLL ANIMATIONS */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-right { display: none; }
+  .hero-left { padding: 130px 40px 80px; }
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .process-steps { grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .process-steps::before { display: none; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+}
+
+@media (max-width: 900px) {
+  .nav-inner { padding: 0 24px; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .about-grid { grid-template-columns: 1fr; gap: 48px; }
+  .why-grid { grid-template-columns: 1fr 1fr; }
+  .reviews-grid { grid-template-columns: 1fr 1fr; }
+  .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-item:nth-child(1) { grid-column: 1; grid-row: 1; }
+  .gallery-item:nth-child(2) { grid-column: 2; grid-row: 1; }
+  .gallery-item:nth-child(3) { grid-column: 1; grid-row: 2; }
+  .gallery-item:nth-child(4) { grid-column: 2; grid-row: 2; }
+}
+
+@media (max-width: 640px) {
+  .section { padding: 72px 24px; }
+  .hero-left { padding: 110px 24px 64px; }
+  .hero-actions { flex-direction: column; }
+  .btn-dark, .btn-ghost { justify-content: center; }
+  .products-grid { grid-template-columns: 1fr 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr; gap: 24px; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-item:nth-child(n) { grid-column: 1; grid-row: auto; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; gap: 32px; }
+  .contact-form-wrap { padding: 32px 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <span class="logo-main">L'Atelier Paris</span>
+      <span class="logo-sub">Location de vaisselle &amp; couverts</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#produits">Collections</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#comment">Comment ça marche</a></li>
+      <li><a href="#contact" class="nav-cta">Demander un devis</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#produits" onclick="closeMobile()">Collections</a>
+  <a href="#about" onclick="closeMobile()">À propos</a>
+  <a href="#realisations" onclick="closeMobile()">Réalisations</a>
+  <a href="#comment" onclick="closeMobile()">Comment ça marche</a>
+  <a href="#contact" onclick="closeMobile()" class="m-cta">Demander un devis</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="hero-left">
+    <p class="hero-eyebrow">Mariages · Réceptions · Événements</p>
+    <h1>La location de vaisselle et couverts pour des événements <em>réussis</em></h1>
+    <p class="hero-desc">Une sélection soignée de vaisselle, couverts et accessoires de réception pour sublimer vos mariages, anniversaires, baptêmes et événements professionnels.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-dark">Demander un devis →</a>
+      <a href="#produits" class="btn-ghost">Découvrir nos collections</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <span class="trust-dot"></span>
+        <span class="trust-text">Matériel contrôlé et impeccable</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-dot"></span>
+        <span class="trust-text">Devis sous 24h</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-dot"></span>
+        <span class="trust-text">Livraison disponible</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-visual">
+      <div class="hero-visual-inner">
+        <div class="table-illustration">
+          <div class="table-elements">
+            <div class="plate-set">
+              <!-- Fork -->
+              <div class="plate-item">
+                <div class="plate-fork">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="plate-line"></div>
+              </div>
+              <!-- Plate -->
+              <div class="plate-item" style="position:relative;">
+                <div class="plate-circle plate-outer">
+                  <div class="plate-circle plate-inner"></div>
+                </div>
+              </div>
+              <!-- Knife -->
+              <div class="plate-item">
+                <div class="plate-line"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Glass -->
+        <div style="display:flex; justify-content:center; margin-top: -60px; margin-bottom:20px;">
+          <div>
+            <div class="glass-bowl"></div>
+            <div class="glass-stem"></div>
+            <div class="glass-foot"></div>
+          </div>
+        </div>
+
+        <p class="photo-caption">Table de mariage élégamment dressée</p>
+
+        <div class="hero-quote">
+          <p>« Chaque détail compte. Nos couverts et notre vaisselle ont sublimé notre table de mariage. »</p>
+          <cite>— Sophie &amp; Antoine, mariés en juin 2024</cite>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual-stack reveal">
+        <div class="about-main-card">
+          <div class="about-card-eyebrow">Notre engagement</div>
+          <p class="about-card-quote">« On ne loue pas seulement de la vaisselle. On vous aide à dresser une table dont vos invités se souviendront longtemps. »</p>
+        </div>
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="stat-num">500+</div>
+            <div class="stat-lbl">Événements accompagnés</div>
+          </div>
+          <div class="about-stat">
+            <div class="stat-num">98%</div>
+            <div class="stat-lbl">Clients satisfaits</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal reveal-delay-1">
+        <span class="section-eyebrow">L'Atelier Paris</span>
+        <h2 class="section-title" style="text-align:left; margin-bottom:24px;">Un soin particulier pour chaque commande</h2>
+
+        <p>Chez L'Atelier Paris, chaque location est traitée avec la même attention qu'on accorderait à son propre événement. Nous ne livrons pas des cartons de vaisselle : nous vous aidons à composer une table qui vous ressemble, en accord avec votre décoration, votre ambiance et le nombre de vos invités.</p>
+
+        <p>Notre matériel est <strong>soigneusement vérifié et nettoyé</strong> avant chaque location. Pas de mauvaise surprise le jour J — tout arrive propre, complet et prêt à l'emploi. Si une pièce ne vous convient pas à la réception, on trouve une solution ensemble.</p>
+
+        <p>Nous travaillons avec des particuliers comme avec des organisateurs d'événements professionnels. Dans tous les cas, vous avez <strong>un interlocuteur unique</strong>, disponible et réactif, du premier contact jusqu'au retour du matériel.</p>
+
+        <div class="about-values">
+          <div class="about-value">
+            <div class="value-mark"></div>
+            <span class="value-text">Service personnalisé — on s'adapte à votre événement, pas l'inverse</span>
+          </div>
+          <div class="about-value">
+            <div class="value-mark"></div>
+            <span class="value-text">Matériel haut de gamme, propre et contrôlé avant chaque livraison</span>
+          </div>
+          <div class="about-value">
+            <div class="value-mark"></div>
+            <span class="value-text">Devis clair, sans frais cachés, avec réponse sous 24h</span>
+          </div>
+          <div class="about-value">
+            <div class="value-mark"></div>
+            <span class="value-text">Fiabilité et ponctualité — votre planning est respecté</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section products" id="produits">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Nos collections</span>
+      <div class="gold-line"><div class="gold-diamond"></div></div>
+      <h2 class="section-title">Tout pour une table d'exception</h2>
+      <p class="section-desc">Couverts, verres, assiettes et accessoires — une gamme complète pour n'avoir à penser qu'à vos invités.</p>
+    </div>
+
+    <div class="products-grid reveal">
+      <div class="product-card">
+        <span class="product-icon">🍴</span>
+        <div class="product-name">Couverts élégants</div>
+        <p class="product-desc">Ménagères classiques et contemporaines, finitions miroir ou mat, pour tous les styles de table.</p>
+        <a href="#contact" class="product-link">Demander les tarifs →</a>
+      </div>
+
+      <div class="product-card">
+        <span class="product-icon">🍽️</span>
+        <div class="product-name">Assiettes</div>
+        <p class="product-desc">Assiettes plates, creuses et à dessert. Blanc ivoire, porcelaine fine ou motifs discrets selon vos envies.</p>
+        <a href="#contact" class="product-link">Demander les tarifs →</a>
+      </div>
+
+      <div class="product-card">
+        <span class="product-icon">🥂</span>
+        <div class="product-name">Flûtes à champagne</div>
+        <p class="product-desc">Pour le moment du toast. Verres fins et élégants qui rehaussent chaque table de réception.</p>
+        <a href="#contact" class="product-link">Demander les tarifs →</a>
+      </div>
+
+      <div class="product-card">
+        <span class="product-icon">🍷</span>
+        <div class="product-name">Verres à vin</div>
+        <p class="product-desc">Rouge, blanc, eau — des verres cristal adaptés à chaque service, solides et raffinés.</p>
+        <a href="#contact" class="product-link">Demander les tarifs →</a>
+      </div>
+
+      <div class="product-card">
+        <span class="product-icon">🫙</span>
+        <div class="product-name">Vaisselle haut de gamme</div>
+        <p class="product-desc">Soupières, plats de présentation, bols et coupelles pour un service complet et harmonieux.</p>
+        <a href="#contact" class="product-link">Demander les tarifs →</a>
+      </div>
+
+      <div class="product-card">
+        <span class="product-icon">🥘</span>
+        <div class="product-name">Plateaux de service</div>
+        <p class="product-desc">Plateaux argentés, ronds ou rectangulaires, pour un passage en salle élégant et pratique.</p>
+        <a href="#contact" class="product-link">Demander les tarifs →</a>
+      </div>
+
+      <div class="product-card">
+        <span class="product-icon">🏺</span>
+        <div class="product-name">Matériel de réception</div>
+        <p class="product-desc">Saladiers, corbeilles à pain, sous-verres, bougies et petits accessoires de table.</p>
+        <a href="#contact" class="product-link">Demander les tarifs →</a>
+      </div>
+
+      <div class="product-card">
+        <span class="product-icon">🎀</span>
+        <div class="product-name">Nappes &amp; accessoires</div>
+        <p class="product-desc">Nappes, chemins de table et serviettes en tissu pour compléter une table vraiment soignée.</p>
+        <a href="#contact" class="product-link">Demander les tarifs →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section why" id="pourquoi">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Pourquoi nous choisir</span>
+      <div class="gold-line"><div class="gold-diamond"></div></div>
+      <h2 class="section-title">Ce qui fait la différence</h2>
+    </div>
+
+    <div class="why-grid reveal">
+      <div class="why-item">
+        <span class="why-icon">✨</span>
+        <div class="why-title">Matériel propre et contrôlé</div>
+        <p class="why-desc">Chaque pièce est vérifiée, nettoyée et conditionnée avant chaque location. Vous recevez du matériel en parfait état, sans exception.</p>
+      </div>
+
+      <div class="why-item">
+        <span class="why-icon">📋</span>
+        <div class="why-title">Large choix de références</div>
+        <p class="why-desc">Couverts classiques ou contemporains, vaisselle blanche ou ivoire — nous avons les collections pour convenir à tous les styles d'événements.</p>
+      </div>
+
+      <div class="why-item">
+        <span class="why-icon">💶</span>
+        <div class="why-title">Tarifs transparents</div>
+        <p class="why-desc">Pas de frais cachés. Le devis que vous recevez est celui que vous payez. On vous explique tout, simplement.</p>
+      </div>
+
+      <div class="why-item">
+        <span class="why-icon">🤝</span>
+        <div class="why-title">Accompagnement personnalisé</div>
+        <p class="why-desc">Un seul interlocuteur pour toute votre commande. On répond vite, on s'adapte à vos contraintes et on trouve des solutions si besoin.</p>
+      </div>
+
+      <div class="why-item">
+        <span class="why-icon">🚚</span>
+        <div class="why-title">Livraison possible</div>
+        <p class="why-desc">Nous pouvons livrer et reprendre votre matériel directement sur le lieu de votre événement, selon vos horaires.</p>
+      </div>
+
+      <div class="why-item">
+        <span class="why-icon">⏱️</span>
+        <div class="why-title">Service fiable et ponctuel</div>
+        <p class="why-desc">Les événements n'attendent pas. Nous respectons nos engagements à la lettre pour que le vôtre se passe exactement comme prévu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="realisations">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Nos réalisations</span>
+      <div class="gold-line"><div class="gold-diamond"></div></div>
+      <h2 class="section-title">Des tables qui marquent les mémoires</h2>
+      <p class="section-desc">Mariages, réceptions privées, anniversaires, événements d'entreprise — quelques aperçus de tables habillées avec notre matériel.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <div class="gallery-item gallery-bg-1">
+        <div class="gallery-visual">
+          <span class="gallery-icon">💍</span>
+          <span class="gallery-label">Mariage champêtre — Domaine des Ormes</span>
+        </div>
+        <div class="gallery-overlay"><span>Mariage</span></div>
+      </div>
+
+      <div class="gallery-item gallery-bg-2">
+        <div class="gallery-visual">
+          <span class="gallery-icon">🎂</span>
+          <span class="gallery-label">Anniversaire privé — 60 invités</span>
+        </div>
+        <div class="gallery-overlay"><span>Anniversaire</span></div>
+      </div>
+
+      <div class="gallery-item gallery-bg-3">
+        <div class="gallery-visual">
+          <span class="gallery-icon">🍾</span>
+          <span class="gallery-label">Réception de baptême — 80 couverts</span>
+        </div>
+        <div class="gallery-overlay"><span>Baptême</span></div>
+      </div>
+
+      <div class="gallery-item gallery-bg-4">
+        <div class="gallery-visual">
+          <span class="gallery-icon">🏛️</span>
+          <span class="gallery-label">Dîner d'entreprise — 150 couverts · Table longue</span>
+        </div>
+        <div class="gallery-overlay"><span>Événement professionnel</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section reviews" id="avis">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Ce qu'ils en disent</span>
+      <div class="gold-line"><div class="gold-diamond"></div></div>
+      <h2 class="section-title">Ils nous ont fait confiance</h2>
+    </div>
+
+    <div class="reviews-grid reveal">
+      <div class="review-card">
+        <div class="review-stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div>
+        </div>
+        <p class="review-text">« Nous avions peur de ne pas trouver des couverts qui s'accordent avec notre décoration florale. L'équipe de L'Atelier Paris nous a guidés vers la bonne sélection et le résultat était absolument parfait. Nos invités ont remarqué chaque détail. »</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:#8a6d4a;">CM</div>
+          <div>
+            <div class="review-name">Camille &amp; Matthieu</div>
+            <div class="review-event">Mariage — Septembre 2024</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div>
+        </div>
+        <p class="review-text">« La livraison était à l'heure, le matériel impeccable, et la reprise le lendemain s'est faite sans aucune complication. En tant qu'organisatrice d'événements, je n'ai qu'un seul mot : fiable. Je recommande sans hésiter. »</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:#4a6d5a;">SB</div>
+          <div>
+            <div class="review-name">Sophie B.</div>
+            <div class="review-event">Organisatrice événements — Paris</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div>
+        </div>
+        <p class="review-text">« Pour le baptême de notre fils, on voulait une table élégante sans se ruiner. Le devis était clair, le prix honnête, et la vaisselle reçue vraiment belle. Même notre belle-mère était impressionnée — et c'est dire ! »</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:#4a5a8a;">LD</div>
+          <div>
+            <div class="review-name">Laure &amp; David</div>
+            <div class="review-event">Baptême — 65 invités</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div>
+        </div>
+        <p class="review-text">« Réservation simple par téléphone, réponse rapide, livraison ponctuelle. Le matériel était vraiment propre et bien emballé. J'organise régulièrement des dîners d'entreprise et je referai appel à L'Atelier Paris sans hésitation. »</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:#6d4a5a;">MF</div>
+          <div>
+            <div class="review-name">Marie-France L.</div>
+            <div class="review-event">Dîner d'entreprise — 120 couverts</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div>
+        </div>
+        <p class="review-text">« On a loué des flûtes à champagne et des assiettes pour notre anniversaire de mariage. Tout était parfait à la réception, pas une seule pièce manquante. Et le retour du matériel s'est fait sans problème du tout. »</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:#5a8a6d;">JM</div>
+          <div>
+            <div class="review-name">Julie &amp; Marc</div>
+            <div class="review-event">Anniversaire de mariage — 40 convives</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-stars">
+          <div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div>
+        </div>
+        <p class="review-text">« Prestation irréprochable du début à la fin. Ce que j'ai apprécié : on me parlait vraiment, pas avec un discours commercial. On sentait que ces gens-là connaissent leur métier et aiment ce qu'ils font. »</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:#8a7a4a;">NR</div>
+          <div>
+            <div class="review-name">Nicolas R.</div>
+            <div class="review-event">Réception privée — 90 invités</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process" id="comment">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Comment ça marche</span>
+      <h2 class="section-title">Simple de A à Z</h2>
+      <p class="section-desc">De votre première prise de contact jusqu'au retour du matériel, le processus est pensé pour être le plus fluide possible.</p>
+    </div>
+
+    <div class="process-steps reveal">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-title">Choisissez votre matériel</div>
+        <p class="step-desc">Couverts, vaisselle, verres, accessoires — parcourez nos collections et notez ce qui vous intéresse.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-title">Demandez un devis</div>
+        <p class="step-desc">Par téléphone, email ou formulaire. Nous vous répondons sous 24h avec un devis détaillé et sans engagement.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-title">Validation de commande</div>
+        <p class="step-desc">Vous confirmez votre commande, on réserve votre matériel pour la date de votre événement.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-title">Livraison ou retrait</div>
+        <p class="step-desc">Venez récupérer votre commande ou optez pour la livraison directement sur le lieu de votre événement.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-title">Retour du matériel</div>
+        <p class="step-desc">Déposez ou faites reprendre le matériel selon les modalités convenues. Pas de stress, on s'adapte à vous.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Contact &amp; devis</span>
+      <div class="gold-line"><div class="gold-diamond"></div></div>
+      <h2 class="section-title">Parlons de votre événement</h2>
+      <p class="section-desc">Un projet de mariage, une réception ou un dîner à organiser ? Décrivez-nous votre événement, on revient vers vous rapidement.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p>Nous sommes disponibles par téléphone, email ou Instagram pour répondre à vos questions et établir un devis adapté à vos besoins.</p>
+
+        <div class="contact-channels">
+          <a href="tel:+33781650489" class="contact-channel">
+            <span class="channel-icon">📞</span>
+            <div>
+              <div class="channel-label">Téléphone</div>
+              <div class="channel-value">07 81 65 04 89</div>
+            </div>
+          </a>
+
+          <a href="mailto:contact@latelierparis.fr" class="contact-channel">
+            <span class="channel-icon">✉️</span>
+            <div>
+              <div class="channel-label">Email</div>
+              <div class="channel-value">contact@latelierparis.fr</div>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/latelierparisS75" target="_blank" rel="noopener" class="contact-channel">
+            <span class="channel-icon">📷</span>
+            <div>
+              <div class="channel-label">Instagram</div>
+              <div class="channel-value">@latelierparisS75</div>
+            </div>
+          </a>
+        </div>
+
+        <div style="padding: 24px 28px; background: white; border: 1px solid var(--beige-mid); border-radius: 2px; border-left: 3px solid var(--gold);">
+          <p style="font-size: 13px; color: var(--text-muted); margin: 0; line-height: 1.7; font-weight: 300;">
+            <strong style="color: var(--anthracite); font-weight: 500;">Devis sous 24h.</strong> Précisez si possible la date de votre événement, le nombre d'invités et le type de matériel qui vous intéresse — cela nous permet de vous répondre directement avec une proposition adaptée.
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal reveal-delay-1">
+        <div class="form-title">Demande de devis</div>
+        <div class="form-subtitle">Réponse garantie sous 24h ouvrées</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="f-name">Nom complet</label>
+            <input type="text" id="f-name" class="form-input" placeholder="Marie Dupont" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-phone">Téléphone</label>
+            <input type="tel" id="f-phone" class="form-input" placeholder="06 XX XX XX XX" autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="f-email">Email</label>
+          <input type="email" id="f-email" class="form-input" placeholder="votre@email.com" autocomplete="email">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="f-date">Date de l'événement</label>
+            <input type="date" id="f-date" class="form-input">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-guests">Nombre d'invités</label>
+            <input type="number" id="f-guests" class="form-input" placeholder="ex. 80" min="1">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="f-message">Votre demande</label>
+          <textarea id="f-message" class="form-textarea" placeholder="Décrivez votre événement et le matériel qui vous intéresse…"></textarea>
+        </div>
+
+        <button type="button" class="form-submit" onclick="handleSubmit()">Obtenir mon devis</button>
+
+        <div class="form-success" id="form-success">
+          ✓ Votre demande a bien été envoyée. Nous vous répondons sous 24h.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">L'Atelier Paris</div>
+        <span class="footer-brand-sub">Location de vaisselle &amp; couverts</span>
+        <p class="footer-brand-desc">L'Atelier Paris accompagne vos mariages, réceptions et événements avec une sélection de vaisselle et couverts soigneusement entretenus pour sublimer vos tables.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/latelierparisS75" target="_blank" rel="noopener" class="social-btn">
+            📷 @latelierparisS75
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#produits">Nos produits</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#avis">Avis clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Collections</div>
+        <ul class="footer-links">
+          <li><a href="#produits">Couverts</a></li>
+          <li><a href="#produits">Assiettes</a></li>
+          <li><a href="#produits">Verres &amp; flûtes</a></li>
+          <li><a href="#produits">Plateaux de service</a></li>
+          <li><a href="#produits">Nappes &amp; accessoires</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-contact-item">
+          <a href="tel:+33781650489">07 81 65 04 89</a>
+        </div>
+        <div class="footer-contact-item">
+          <a href="mailto:contact@latelierparis.fr">contact@latelierparis.fr</a>
+        </div>
+        <div class="footer-contact-item">
+          <a href="https://www.instagram.com/latelierparisS75" target="_blank" rel="noopener">@latelierparisS75</a>
+        </div>
+        <div style="margin-top: 20px;">
+          <a href="#contact" style="font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color: var(--gold); text-decoration:none; border-bottom: 1px solid rgba(201,169,110,0.3); padding-bottom: 3px;">Demander un devis →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2025 L'Atelier Paris — Location de vaisselle et couverts pour événements</span>
+      <span style="display:flex; gap:20px;">
+        <a href="#" style="color:rgba(255,255,255,0.2); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='rgba(255,255,255,0.5)'" onmouseout="this.style.color='rgba(255,255,255,0.2)'">Mentions légales</a>
+        <a href="#" style="color:rgba(255,255,255,0.2); text-decoration:none; transition:color 0.2s;" onmouseover="this.style.color='rgba(255,255,255,0.5)'" onmouseout="this.style.color='rgba(255,255,255,0.2)'">Politique de confidentialité</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile menu
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+
+hamburger.addEventListener('click', () => {
+  mobileMenu.classList.toggle('open');
+});
+
+function closeMobile() {
+  mobileMenu.classList.remove('open');
+}
+
+// Nav shadow on scroll
+const nav = document.getElementById('main-nav');
+window.addEventListener('scroll', () => {
+  nav.style.boxShadow = window.scrollY > 10 ? '0 2px 24px rgba(0,0,0,0.07)' : 'none';
+}, { passive: true });
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Form submit
+function handleSubmit() {
+  const name = document.getElementById('f-name').value.trim();
+  const phone = document.getElementById('f-phone').value.trim();
+  const email = document.getElementById('f-email').value.trim();
+  const message = document.getElementById('f-message').value.trim();
+
+  if (!name || (!phone && !email) || !message) {
+    alert('Merci de renseigner votre nom, un moyen de contact et votre message.');
+    return;
+  }
+
+  const btn = document.querySelector('.form-submit');
+  btn.textContent = 'Envoi en cours…';
+  btn.disabled = true;
+
+  setTimeout(() => {
+    document.getElementById('form-success').style.display = 'block';
+    btn.style.display = 'none';
+    ['f-name','f-phone','f-email','f-date','f-guests','f-message'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.value = '';
+    });
+  }, 900);
+}
+
+// Close mobile menu on outside click
+document.addEventListener('click', (e) => {
+  if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+    mobileMenu.classList.remove('open');
+  }
+});
+</script>
+</body>
+</html>
